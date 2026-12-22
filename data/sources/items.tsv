@@ -1,0 +1,12 @@
+# One row per programme item of FastPath. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://fastpathconference.github.io/FastPath2022
+2022	talk	Organizing committee	Erik R. Altman [organizer]#75/5714;Parijat Dube [organizer]#77/277;Nandita Vijaykumar [organizer]#163/0027;Yushi Guan [organizer]#280/0249	https://fastpathconference.github.io/FastPath2022
+2022	session	Programme		https://fastpathconference.github.io/FastPath2022
+2022	invited	Ingesting and Processing Data Efficiently for Machine Learning	Andreas Moshovos#m/AndreasMoshovos	https://fastpathconference.github.io/FastPath2022
+2022	invited	Machine Learning for Better Medicine	Yuan Luo#90/6959-1	https://fastpathconference.github.io/FastPath2022
+2022	invited	System Requirements for Deep Learning Foundational Models	Bishwaranjan Bhattacharjee#19/2910	https://fastpathconference.github.io/FastPath2022
+2022	invited	Using Processing-in-Memory to Accelerate Edge Machine Learning	Saugata Ghose#94/7357	https://fastpathconference.github.io/FastPath2022
+2022	invited	AI4Physics: From Conceptualization to AI-Driven Discovery at Scale	Eliu A. Huerta#194/2331	https://fastpathconference.github.io/FastPath2022
+2022	invited	SODA: An End-To-End Open-Source Hardware Compiler for Machine Learning Accelerators	Antonino Tumeo#53/3654	https://fastpathconference.github.io/FastPath2022
+2022	invited	Faster Learning on Slow Hardware	Tor M. Aamodt#a/TorMAamodt	https://fastpathconference.github.io/FastPath2022

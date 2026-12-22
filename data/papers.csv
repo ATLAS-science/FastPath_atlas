@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,fastpath2022.txt
+1,2022,talk,Organizing committee,Erik R. Altman (organizer); Parijat Dube (organizer); Nandita Vijaykumar (organizer); Yushi Guan (organizer),Organizers,,fastpath2022.txt
+1,2022,session,Programme,,,,fastpath2022.txt
+1,2022,invited,Ingesting and Processing Data Efficiently for Machine Learning,Andreas Moshovos,Programme,,fastpath2022.txt
+1,2022,invited,Machine Learning for Better Medicine,Yuan Luo,Programme,,fastpath2022.txt
+1,2022,invited,System Requirements for Deep Learning Foundational Models,Bishwaranjan Bhattacharjee,Programme,,fastpath2022.txt
+1,2022,invited,Using Processing-in-Memory to Accelerate Edge Machine Learning,Saugata Ghose,Programme,,fastpath2022.txt
+1,2022,invited,AI4Physics: From Conceptualization to AI-Driven Discovery at Scale,Eliu A. Huerta,Programme,,fastpath2022.txt
+1,2022,invited,SODA: An End-To-End Open-Source Hardware Compiler for Machine Learning Accelerators,Antonino Tumeo,Programme,,fastpath2022.txt
+1,2022,invited,Faster Learning on Slow Hardware,Tor M. Aamodt,Programme,,fastpath2022.txt
