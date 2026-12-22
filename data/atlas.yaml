@@ -1,0 +1,22 @@
+# Settings of the FastPath atlas. Read by tools/build_atlas.py.
+id: fastpath
+short: "FastPath"
+name: "International Workshop on Performance Analysis of Machine Learning Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/FastPath_atlas
+site: https://atlas-science.github.io/FastPath_atlas/
+intro: >-
+  Every circle is a person who took part in FastPath, the International Workshop on Performance Analysis of Machine Learning Systems:
+  a workshop on finding out why a machine learning system is slow and how to make it faster.
+  It usually meets with ISPASS (the International Symposium on Performance Analysis of Systems and Software); in 2022 it met with MICRO.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://fastpathconference.github.io/FastPath2022).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the editions held with ISPASS.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

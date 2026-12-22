@@ -1,0 +1,14 @@
+# FastPath 2022 (9th FastPath), held with MICRO 2022
+# source: https://fastpathconference.github.io/FastPath2022 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Erik R. Altman {Erik R. Altman Dblphfxfhbe} [organizer]; Parijat Dube {Parijat Dube Dblphhxchh} [organizer]; Nandita Vijaykumar {Nandita Vijaykumar Dblpbgdxaach} [organizer]; Yushi Guan {Yushi Guan Dblpciaxacej} [organizer]
+@session Programme | 
+@invited Ingesting and Processing Data Efficiently for Machine Learning | Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+@invited Machine Learning for Better Medicine | Yuan Luo {Yuan Luo Dblpjaxgjfjyb}
+@invited System Requirements for Deep Learning Foundational Models | Bishwaranjan Bhattacharjee {Bishwaranjan Bhattacharjee Dblpbjxcjba}
+@invited Using Processing-in-Memory to Accelerate Edge Machine Learning | Saugata Ghose {Saugata Ghose Dblpjexhdfh}
+@invited AI4Physics: From Conceptualization to AI-Driven Discovery at Scale | Eliu A. Huerta {Eliu A. Huerta Dblpbjexcddb}
+@invited SODA: An End-To-End Open-Source Hardware Compiler for Machine Learning Accelerators | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
+@invited Faster Learning on Slow Hardware | Tor M. Aamodt {Tor M. Aamodt Dblpaxtormaamodt}
